@@ -1570,18 +1570,18 @@ cvs.forEach((c,i)=>window.GAME.draw(c.getContext('2d'),i,0.3+t));}requestAnimati
 </div>
 <div style="width:620px; height:600px;"><svg class="trisvg" aria-label="Três esferas que se aproximam e se sobrepõem: universidade (azul), empresa (vermelho) e governo (amarelo)" width="620" height="600" viewBox="0 0 620 600" style="overflow:visible;">
 <defs>
-<radialGradient id="tgB" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#9cc0f0"/><stop offset=".45" stop-color="#3F6CA8"/><stop offset="1" stop-color="#16294a"/></radialGradient>
-<radialGradient id="tgR" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f3a58f"/><stop offset=".45" stop-color="#C2573F"/><stop offset="1" stop-color="#4e1a10"/></radialGradient>
-<radialGradient id="tgG" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#fbe3a0"/><stop offset=".45" stop-color="#D6AE48"/><stop offset="1" stop-color="#5a4210"/></radialGradient>
-<radialGradient id="tgH" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<radialGradient id="tgC" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fffbe8" stop-opacity="1"/><stop offset=".35" stop-color="#ffd76a" stop-opacity=".7"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient>
-<filter id="tgS" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<radialGradient id="fgB" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#9cc0f0"/><stop offset=".45" stop-color="#3F6CA8"/><stop offset="1" stop-color="#16294a"/></radialGradient>
+<radialGradient id="fgR" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f3a58f"/><stop offset=".45" stop-color="#C2573F"/><stop offset="1" stop-color="#4e1a10"/></radialGradient>
+<radialGradient id="fgG" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#fbe3a0"/><stop offset=".45" stop-color="#D6AE48"/><stop offset="1" stop-color="#5a4210"/></radialGradient>
+<radialGradient id="fgH" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="fgC" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fffbe8" stop-opacity="1"/><stop offset=".35" stop-color="#ffd76a" stop-opacity=".7"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient>
+<filter id="fgS" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
 </defs>
-<ellipse class="tsh" cx="310" cy="590" rx="250" ry="26" fill="#000" opacity=".45" filter="url(#tgS)"/>
-<g class="sph" data-x="215" data-y="205" data-dx="-170" data-dy="-80"><circle r="185" fill="url(#tgB)" opacity=".86" style="mix-blend-mode:screen"/><ellipse cx="-62" cy="-78" rx="70" ry="44" fill="url(#tgH)" transform="rotate(-30 -62 -78)"/><text x="-60" y="-40" text-anchor="middle" style="font:700 26px Inter, Arial, sans-serif; fill:#fff; paint-order:stroke; stroke:#0006; stroke-width:4px;">Universidade</text></g>
-<g class="sph" data-x="405" data-y="205" data-dx="170" data-dy="-80"><circle r="185" fill="url(#tgR)" opacity=".84" style="mix-blend-mode:screen"/><ellipse cx="-62" cy="-78" rx="70" ry="44" fill="url(#tgH)" transform="rotate(-30 -62 -78)"/><text x="70" y="-40" text-anchor="middle" style="font:700 26px Inter, Arial, sans-serif; fill:#fff; paint-order:stroke; stroke:#0006; stroke-width:4px;">Empresa</text></g>
-<g class="sph" data-x="310" data-y="390" data-dx="0" data-dy="170"><circle r="185" fill="url(#tgG)" opacity=".84" style="mix-blend-mode:screen"/><ellipse cx="-62" cy="-78" rx="70" ry="44" fill="url(#tgH)" transform="rotate(-30 -62 -78)"/><text x="0" y="110" text-anchor="middle" style="font:700 26px Inter, Arial, sans-serif; fill:#fff; paint-order:stroke; stroke:#0006; stroke-width:4px;">Governo</text></g>
-<circle class="tglow" cx="310" cy="268" r="120" fill="url(#tgC)" opacity="0" style="mix-blend-mode:screen"/>
+<ellipse class="tsh" cx="310" cy="590" rx="250" ry="26" fill="#000" opacity=".45" filter="url(#fgS)"/>
+<g class="sph" data-x="215" data-y="205" data-dx="-170" data-dy="-80"><circle r="185" fill="url(#fgB)" opacity=".86" style="mix-blend-mode:screen"/><ellipse cx="-62" cy="-78" rx="70" ry="44" fill="url(#fgH)" transform="rotate(-30 -62 -78)"/><text x="-60" y="-40" text-anchor="middle" style="font:700 26px Inter, Arial, sans-serif; fill:#fff; paint-order:stroke; stroke:#0006; stroke-width:4px;">Universidade</text></g>
+<g class="sph" data-x="405" data-y="205" data-dx="170" data-dy="-80"><circle r="185" fill="url(#fgR)" opacity=".84" style="mix-blend-mode:screen"/><ellipse cx="-62" cy="-78" rx="70" ry="44" fill="url(#fgH)" transform="rotate(-30 -62 -78)"/><text x="70" y="-40" text-anchor="middle" style="font:700 26px Inter, Arial, sans-serif; fill:#fff; paint-order:stroke; stroke:#0006; stroke-width:4px;">Empresa</text></g>
+<g class="sph" data-x="310" data-y="390" data-dx="0" data-dy="170"><circle r="185" fill="url(#fgG)" opacity=".84" style="mix-blend-mode:screen"/><ellipse cx="-62" cy="-78" rx="70" ry="44" fill="url(#fgH)" transform="rotate(-30 -62 -78)"/><text x="0" y="110" text-anchor="middle" style="font:700 26px Inter, Arial, sans-serif; fill:#fff; paint-order:stroke; stroke:#0006; stroke-width:4px;">Governo</text></g>
+<circle class="tglow" cx="310" cy="268" r="120" fill="url(#fgC)" opacity="0" style="mix-blend-mode:screen"/>
 
 </svg></div>
 <script>
