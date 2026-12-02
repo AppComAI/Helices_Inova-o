@@ -4846,4 +4846,18 @@ syncActive();
   document.addEventListener('keydown',e=>{if(m.classList.contains('hide'))return; e.stopPropagation(); e.preventDefault(); if(e.key==='Escape'||e.key==='Enter'||e.key===' ')close();},true);
 })();
 </script>
+<style id="nav-v3">
+/* Controles: canto inferior direito, metade do tamanho, disco gira ao apontar */
+#bar .navimg{position:fixed !important; right:18px; bottom:14px; z-index:130; --nav-size:min(96px, calc((100vw - 60px) / 4)); column-gap:10px !important;}
+#bar button.rbtn{overflow:visible; isolation:isolate; background:none !important; box-shadow:0 6px 12px #000a !important;}
+#bar button.rbtn::before{content:""; position:absolute; inset:0; border-radius:50%; z-index:-1;
+  background:
+    conic-gradient(from 0deg, #ffffff00 0deg, #ffffffcc 18deg, #ffffff00 40deg, #ffffff00 160deg, #ffffff99 182deg, #ffffff00 205deg, #ffffff00 360deg),
+    radial-gradient(circle at 35% 28%,#fff 0%,#d9dde3 18%,#8c939c 52%,#3b4048 80%,#22262c 100%);
+  box-shadow:inset 0 -3px 6px #0008;}
+#bar button.rbtn::after{z-index:-1;}
+#bar button.rbtn:hover::before,#bar button.rbtn:focus-visible::before{animation:navSpin 1.2s linear infinite;}
+#bar button.rbtn:hover::after{box-shadow:inset 0 2px 6px #000c, 0 0 0 2px #9fd2ff66;}
+@keyframes navSpin{to{transform:rotate(360deg)}}
+</style>
 </body></html>
